@@ -1,0 +1,31 @@
+{
+  "slug": "dipole-jaws",
+  "worker": "nexnerv-home",
+  "package": "DIPOLE_JAWS_source (5).zip",
+  "title": "Dipole Jaws",
+  "type": "3D WebGL2 · Magnetic Action",
+  "description": "Steer two magnetic cores joined by a living wire. Sweep and implode enemies, parry charges at the perfect instant, and clamp bosses between the jaws.",
+  "facts": [
+    "5 Campaign Stages",
+    "15 Bosses",
+    "4 Rule-changing Arenas"
+  ],
+  "cta": "Play Dipole Jaws",
+  "thumbnailAlt": "Dipole Jaws title screen and game arena",
+  "order": 160,
+  "published": true,
+  "legacyPaths": [],
+  "replaces": [],
+  "verification": {
+    "rules": {
+      "passed": 265,
+      "failed": 0
+    },
+    "browserSuite": {
+      "passed": 163,
+      "failed": 0
+    },
+    "siteGameplay": "passed",
+    "physicalDevicePerformance": "unverified"
+  }
+}
